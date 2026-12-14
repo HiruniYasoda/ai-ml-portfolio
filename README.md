@@ -26,3 +26,6 @@ A collection of hands-on data science, machine learning, and data mining project
    pip install pandas numpy scikit-learn matplotlib mlxtend jupyter
    ```
 3. Open any notebook with JupyterLab, VS Code, or Google Colab.
+
+## License
+This repository is licensed under the [MIT License](./LICENSE).
