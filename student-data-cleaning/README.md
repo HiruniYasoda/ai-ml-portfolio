@@ -10,3 +10,6 @@ A data wrangling project focused on cleaning a messy student dataset (`students_
 
 ## Tech Stack
 - Python, Pandas, NumPy
+
+## Note
+Ensure \students_raw.csv\ is in the same directory before running the notebook.
