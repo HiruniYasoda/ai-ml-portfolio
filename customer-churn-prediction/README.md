@@ -10,3 +10,6 @@ An end-to-end machine learning pipeline to predict whether a customer will churn
 ## Tech Stack
 - Python, Pandas, NumPy
 - Scikit-learn
+
+## Note
+Update \TRAIN_PATH\ in the setup cell if your dataset is stored in a different location.
